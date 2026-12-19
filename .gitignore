@@ -1,0 +1,29 @@
+# CMake and local packages
+/build/
+/build-*/
+/cmake-build-*/
+/dist/
+/CMakeUserPresets.json
+/compile_commands.json
+/CMakeCache.txt
+/CMakeFiles/
+/_deps/
+/Testing/
+
+# ROMs and emulator data
+/roms/
+*.[gG][bB]
+*.[gG][bB][cC]
+*.sav
+*.sav.bak
+*.state
+imgui.ini
+
+# Local tools and macOS
+.DS_Store
+.vscode/
+.idea/
+.cache/
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Game Boy Color Emulator
+Exec=gameboy-color %f
+Icon=gameboy-color
+Categories=Game;Emulator;
+Terminal=false
